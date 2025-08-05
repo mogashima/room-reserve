@@ -1,0 +1,78 @@
+.error-message {
+    color: red;
+}
+
+.success-message {
+    color: green;
+}
+
+.error-message,
+.success-message {
+    margin-top: 1rem;
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+.add-button,
+.back-button,
+.edit-button,
+.room-button,
+.cancel-button,
+.delete-button {
+    padding: 0.5rem 1rem;
+    border: none;
+    color: white;
+    font-size: 0.9rem;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.add-button {
+    background-color: #007bff;
+}
+
+.add-button:hover {
+    background-color: #0056b3;
+}
+
+.back-button {
+    background-color: #6c757d;
+}
+
+.back-button:hover {
+    background-color: #5a6268;
+}
+
+.edit-button {
+    background-color: #28a745;
+}
+
+.edit-button:hover {
+    background-color: #1e7e34;
+}
+
+.room-button {
+    background-color: #17a2b8;
+}
+
+.room-button:hover {
+    background-color: #117a8b;
+}
+
+.cancel-button {
+    background-color: #ffc107;
+    color: #212529;
+}
+
+.cancel-button:hover {
+    background-color: #e0a800;
+    color: #212529;
+}
+
+.delete-button {
+    background-color: #dc3545;
+}
+
+.delete-button:hover {
+    background-color: #bd2130;
+}
